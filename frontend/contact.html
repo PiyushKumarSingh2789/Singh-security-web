@@ -107,7 +107,7 @@
                             <input type="tel" id="phone" placeholder="Phone / Signal">
                         </div>
                         <div class="input-group">
-                            <select id="service">
+                            <select id="service" required>
                                 <option value="">Interested in —</option>
                                 <option>CCTV & AI Surveillance</option>
                                 <option>Biometric & Access Control</option>
@@ -153,7 +153,7 @@
             };
 
             try {
-                const res = await fetch('http://localhost:5000/api/submit', {
+                const res = await fetch('https://singh-security-web.onrender.com/api/submit', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload)
@@ -168,7 +168,7 @@
                     msgDiv.style.color = '#ff5555';
                 }
             } catch (err) {
-                msgDiv.innerHTML = '✗ Network error. Make sure backend is running on port 5000.';
+                msgDiv.innerHTML = '✗ Network error. Please try again later.';
                 msgDiv.style.color = '#ff5555';
             }
         });
