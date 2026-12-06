@@ -1,0 +1,31 @@
+
+# Python virtual environments
+venv/
+**/venv/
+.venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+*.sqlite3
+**/instance/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Mac files
+.DS_Store
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/

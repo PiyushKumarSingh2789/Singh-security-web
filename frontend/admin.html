@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singh Security Planet | Admin Panel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div id="loginContainer" class="login-container">
+        <div class="login-card">
+            <h2><i class="fas fa-shield-alt"></i> Admin Access</h2>
+            <input type="text" id="username" placeholder="Username" autocomplete="off">
+            <input type="password" id="password" placeholder="Password">
+            <button id="loginBtn">Login <i class="fas fa-arrow-right"></i></button>
+            <div id="loginError" class="error-msg"></div>
+        </div>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+        <nav class="admin-nav">
+            <div class="nav-brand">SINGH SECURITY PLANET – Command Center</div>
+            <button id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </nav>
+        <div class="stats-container">
+            <div class="stat-card"><h3>Total Leads</h3><p id="totalCount">0</p></div>
+            <div class="stat-card"><h3>New</h3><p id="newCount">0</p></div>
+            <div class="stat-card"><h3>Contacted</h3><p id="contactedCount">0</p></div>
+            <div class="stat-card"><h3>Completed</h3><p id="completedCount">0</p></div>
+        </div>
+        <div class="leads-table-container">
+            <table id="leadsTable">
+                <thead>
+                    <tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Service</th><th>Message</th><th>Status</th><th>Date</th><th>Actions</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
