@@ -1,178 +1,212 @@
-<!-- This is your original file with modifications only in the <form> section and bottom script -->
-<!-- I'll provide the full modified file below for clarity -->
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Singh Security Planet | Contact Us</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        /* ALL your original CSS here (copy from your provided contact.html) */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #05070a;
-            color: #ffffff;
-        }
-
-        /* ... (keep everything exactly as you had) ... */
-        /* Remove any yellow line below navbar */
-        .glass-nav {
-            border-bottom: none !important;
-            outline: none;
-        }
-
-        .glass-nav a:focus,
-        .glass-nav a:active,
-        .nav-links a:focus,
-        .nav-links a:active {
-            outline: none;
-            text-decoration: none;
-        }
-
-        /* If using active class */
-        .nav-links a.active {
-            border-bottom: none;
-            box-shadow: none;
-        }
-
-        /* Also check for ::after pseudo-element */
-        .glass-nav::after {
-            display: none;
-        }
-
-        .submit-btn {
-            background: linear-gradient(105deg, #00a3ff20, #0055aa20);
-            border: 1.5px solid #00a3ff;
-            padding: 16px 32px;
-            border-radius: 60px;
-            font-weight: 700;
-            cursor: pointer;
-            width: 100%;
-            transition: 0.3s;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-            color: white;
-        }
-
-        .submit-btn:hover {
-            background: #00a3ff;
-            box-shadow: 0 0 20px #00a3ff;
-        }
-
-        /* ... other styles ... */
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070d18">
+  <meta name="description" content="Contact Singh Security Planet for CCTV, AI surveillance, biometric access control, EPABX, networking and integrated security solutions.">
+  <title>Contact Us | Singh Security Planet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root{--bg:#070d18;--panel:#0d192a;--panel2:#101f33;--blue:#08a5ff;--cyan:#35d5ff;--text:#f4f8ff;--muted:#a8b8cc;--line:rgba(150,190,230,.16);--success:#39d98a;--danger:#ff647c}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Arial,sans-serif;background:radial-gradient(ellipse at 15% 0%,rgba(0,145,255,.14),transparent 35%),radial-gradient(ellipse at 90% 45%,rgba(0,204,255,.08),transparent 30%),var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(7,13,24,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
+    .brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),#0757bd);box-shadow:0 8px 28px #008cff35;font-size:19px}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:600}
+    .nav-links{display:flex;align-items:center;gap:27px;color:#c8d5e5;font-size:13px;font-weight:600}
+    .nav-links a:hover{color:var(--cyan)}
+    .nav-cta,.submit-btn{border:0;border-radius:999px;background:linear-gradient(100deg,#078bea,#075fc8);color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 25px #008cff30;transition:.2s}
+    .nav-cta{padding:12px 19px;font-size:13px}.nav-cta:hover,.submit-btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .hero{padding:82px 0 55px;text-align:center;position:relative;overflow:hidden}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#7bd8ff;border:1px solid #159bdf55;background:#078bea13;padding:8px 14px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+    .eyebrow i{font-size:10px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-2.5px;margin:22px 0 18px;font-weight:800}
+    h1 span,.gradient-text{background:linear-gradient(90deg,#32c5ff,#087bea);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:680px;margin:auto;color:var(--muted);font-size:16px}
+    .hero-line{width:76px;height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan));margin:30px auto 0;border-radius:9px}
+    .main{padding:25px 0 90px}
+    .section-heading{margin-bottom:25px}.section-heading h2{font-size:27px;letter-spacing:-.7px}.section-heading p{color:var(--muted);font-size:14px;margin-top:7px}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}
+    .left-stack{display:grid;gap:17px}
+    .glass{background:linear-gradient(145deg,rgba(18,35,56,.94),rgba(10,22,37,.96));border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 55px #0003}
+    .info-card{padding:23px;display:flex;gap:17px;align-items:flex-start}
+    .icon-box{width:48px;height:48px;flex:0 0 48px;border-radius:15px;display:grid;place-items:center;background:#078bea1c;border:1px solid #159bdf44;color:#51c9ff;font-size:18px}
+    .info-card h3{font-size:15px;margin:1px 0 5px}.info-card p{font-size:13px;color:var(--muted)}
+    .trust-card{padding:23px}.trust-card h3{font-size:16px;margin-bottom:14px}.trust-list{display:grid;gap:12px}.trust-list div{display:flex;align-items:center;gap:10px;color:#c5d4e5;font-size:13px}.trust-list i{color:var(--success)}
+    .form-card{padding:clamp(22px,4vw,36px)}
+    .form-card h2{font-size:25px;letter-spacing:-.7px}.form-card>p{color:var(--muted);font-size:13px;margin:8px 0 25px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+    label{font-size:12px;color:#d7e4f3;font-weight:600}.field input,.field select,.field textarea{width:100%;border:1px solid rgba(160,190,225,.2);background:#081321;color:#f4f8ff;border-radius:12px;padding:14px 15px;font:inherit;font-size:13px;outline:none;transition:.2s}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #078bea20}.field input::placeholder,.field textarea::placeholder{color:#71849c}.field select{appearance:auto}.field select option{background:#0d192a;color:white}.field textarea{resize:vertical;min-height:115px}
+    .submit-btn{width:100%;padding:15px 20px;margin-top:19px;font-size:14px;display:flex;justify-content:center;align-items:center;gap:10px}
+    .form-note{color:#8194aa;font-size:11px;text-align:center;margin-top:14px}.form-message{min-height:22px;margin-top:13px;text-align:center;font-size:13px;font-weight:600}
+    .bottom-cta{margin-top:24px;padding:27px;border-radius:20px;border:1px solid #149eea3d;background:linear-gradient(110deg,#087bea20,#05b8d411);display:flex;align-items:center;justify-content:space-between;gap:20px}.bottom-cta h3{font-size:17px}.bottom-cta p{font-size:12px;color:var(--muted);margin-top:4px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#8497ae;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.contact-grid{grid-template-columns:1fr}.hero{padding-top:62px}.nav-links{gap:14px}.nav-links a:not(.nav-cta){display:none}}
+    @media(max-width:520px){.container{width:min(100% - 28px,1120px)}.nav{min-height:66px}.brand{font-size:13px}.brand-mark{width:38px;height:38px}.nav-cta{padding:10px 13px}.hero{padding:52px 0 38px}h1{letter-spacing:-1.5px}.hero p{font-size:14px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.bottom-cta{align-items:flex-start;flex-direction:column}.info-card{padding:18px}}
+  </style>
 </head>
-
 <body>
-
-    <!-- Same navbar, hero, info cards, map, footer as your original – no changes needed outside the form -->
-
-    <div class="contact-main">
-        <div class="contact-grid">
-            <!-- Left side unchanged -->
-            <div class="fade-up">
-                <div class="info-card">...</div>
-                <div class="map-glass">...</div>
-            </div>
-
-            <!-- Right side: MODIFIED FORM -->
-            <div class="fade-up">
-                <div class="form-glass">
-                    <h2>Request <span style="color:#00a3ff;">Secure Consultation</span></h2>
-                    <p>Fill the encrypted form. Our team will respond within 2 hours.</p>
-                    <form id="contactForm">
-                        <div class="input-group">
-                            <input type="text" id="name" placeholder="Full Name *" required>
-                        </div>
-                        <div class="input-group">
-                            <input type="email" id="email" placeholder="Corporate Email *" required>
-                        </div>
-                        <div class="input-group">
-                            <input type="tel" id="phone" placeholder="Phone / Signal">
-                        </div>
-                        <div class="input-group">
-                            <select id="service" required>
-                                <option value="">Interested in —</option>
-                                <option>CCTV & AI Surveillance</option>
-                                <option>Biometric & Access Control</option>
-                                <option>EPBAX & Networking</option>
-                                <option>Solar Security Systems</option>
-                                <option>Complete Integration</option>
-                            </select>
-                        </div>
-                        <div class="input-group">
-                            <textarea id="message" rows="4"
-                                placeholder="Project details or security inquiry..."></textarea>
-                        </div>
-                        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Send Encrypted
-                            Message</button>
-                        <div id="formMessage" style="margin-top:15px; text-align:center; font-size:0.9rem;"></div>
-                    </form>
-                    <p style="font-size:0.75rem; margin-top: 25px; text-align:center; color:#6a7f99;"><i
-                            class="fas fa-lock"></i> 256-bit SSL — Your data is confidential</p>
-                </div>
-            </div>
-        </div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="contact.html" aria-label="Singh Security Planet home">
+        <span class="brand-mark"><i class="fa-solid fa-shield-halved"></i></span>
+        <span>SINGH SECURITY<small>PLANET · SMART PROTECTION</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="admin.html">Admin Login <i class="fa-solid fa-arrow-right"></i></a>
+      </nav>
     </div>
+  </header>
 
-    <!-- Same footer and script (add fetch logic) -->
-    <script>
-        // Keep your existing Intersection Observer, navbar scroll, etc.
-        // Then add form submission:
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow"><i class="fa-solid fa-circle-check"></i> Your safety, our priority</div>
+      <h1>Let's Secure Your<br><span>World Together.</span></h1>
+      <p>Talk to our team about intelligent surveillance, access control and integrated security solutions designed around your requirements.</p>
+      <div class="hero-line"></div>
+    </div>
+  </section>
 
-        const form = document.getElementById('contactForm');
-        const msgDiv = document.getElementById('formMessage');
+  <main class="main container" id="contact">
+    <div class="contact-grid">
+      <section class="left-stack" aria-label="Contact information">
+        <div class="section-heading">
+          <h2>Get in <span class="gradient-text">Touch</span></h2>
+          <p>Share your requirement and our team will get back to you.</p>
+        </div>
+        <article class="glass info-card">
+          <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+          <div><h3>Security Consultation</h3><p>Discuss your site, project needs and the right security setup with our team.</p></div>
+        </article>
+        <article class="glass info-card" id="services">
+          <div class="icon-box"><i class="fa-solid fa-video"></i></div>
+          <div><h3>CCTV & AI Surveillance</h3><p>Intelligent video monitoring and surveillance solutions for homes and businesses.</p></div>
+        </article>
+        <article class="glass info-card">
+          <div class="icon-box"><i class="fa-solid fa-fingerprint"></i></div>
+          <div><h3>Access & Network Systems</h3><p>Biometric access control, EPBAX, networking and connected security systems.</p></div>
+        </article>
+        <article class="glass trust-card" id="why-us">
+          <h3>Why contact Singh Security?</h3>
+          <div class="trust-list">
+            <div><i class="fa-solid fa-check-circle"></i> Solutions based on your requirements</div>
+            <div><i class="fa-solid fa-check-circle"></i> Multiple security services in one place</div>
+            <div><i class="fa-solid fa-check-circle"></i> Direct project enquiry submission</div>
+            <div><i class="fa-solid fa-check-circle"></i> Your enquiry is sent securely to our server</div>
+          </div>
+        </article>
+      </section>
 
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            msgDiv.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Submitting...';
-            msgDiv.style.color = '#00a3ff';
+      <section class="glass form-card">
+        <h2>Request <span class="gradient-text">Secure Consultation</span></h2>
+        <p>Complete the form below. Fields marked * are required.</p>
+        <form id="contactForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="field">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="field full">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your contact number" autocomplete="tel" maxlength="30">
+            </div>
+            <div class="field full">
+              <label for="service">Interested In *</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="CCTV & AI Surveillance">CCTV & AI Surveillance</option>
+                <option value="Biometric & Access Control">Biometric & Access Control</option>
+                <option value="EPBAX & Networking">EPBAX & Networking</option>
+                <option value="Solar Security Systems">Solar Security Systems</option>
+                <option value="Complete Integration">Complete Integration</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" placeholder="Tell us briefly about your project or security requirements..." maxlength="3000"></textarea>
+            </div>
+          </div>
+          <button class="submit-btn" id="submitBtn" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Enquiry</button>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+          <div class="form-note"><i class="fa-solid fa-lock"></i> Your enquiry is transmitted over HTTPS.</div>
+        </form>
+      </section>
+    </div>
+    <section class="bottom-cta">
+      <div><h3>Have a security project in mind?</h3><p>Send us your requirements using the enquiry form and our team can follow up.</p></div>
+      <a class="nav-cta" href="#contact">Start an Enquiry <i class="fa-solid fa-arrow-up"></i></a>
+    </section>
+  </main>
 
-            const payload = {
-                name: document.getElementById('name').value,
-                email: document.getElementById('email').value,
-                phone: document.getElementById('phone').value,
-                service: document.getElementById('service').value,
-                message: document.getElementById('message').value
-            };
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Singh Security Planet. All rights reserved.</span>
+      <a href="admin.html">Administrator</a>
+    </div>
+  </footer>
 
-            try {
-                const res = await fetch('https://singh-security-web.onrender.com/api/submit', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
-                });
-                const data = await res.json();
-                if (res.ok) {
-                    msgDiv.innerHTML = '✓ Lead submitted successfully! Our team will contact you soon.';
-                    msgDiv.style.color = '#00ffaa';
-                    form.reset();
-                } else {
-                    msgDiv.innerHTML = '✗ Error: ' + (data.error || 'Please try again');
-                    msgDiv.style.color = '#ff5555';
-                }
-            } catch (err) {
-                msgDiv.innerHTML = '✗ Network error. Please try again later.';
-                msgDiv.style.color = '#ff5555';
-            }
-        });
-    </script>
+  <script>
+    (() => {
+      const API_BASE = 'https://singh-security-web.onrender.com/api';
+      const form = document.getElementById('contactForm');
+      const messageBox = document.getElementById('formMessage');
+      const submitButton = document.getElementById('submitBtn');
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+
+        const payload = {
+          name: document.getElementById('name').value.trim(),
+          email: document.getElementById('email').value.trim(),
+          phone: document.getElementById('phone').value.trim(),
+          service: document.getElementById('service').value,
+          message: document.getElementById('message').value.trim()
+        };
+
+        submitButton.disabled = true;
+        submitButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+        messageBox.textContent = 'Submitting your enquiry...';
+        messageBox.style.color = '#65cfff';
+
+        try {
+          const response = await fetch(`${API_BASE}/submit`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const data = await response.json().catch(() => ({}));
+          if (!response.ok) throw new Error(data.error || 'Unable to submit your enquiry. Please try again.');
+          messageBox.textContent = data.message || 'Your enquiry was submitted successfully. Thank you!';
+          messageBox.style.color = '#39d98a';
+          form.reset();
+        } catch (error) {
+          messageBox.textContent = error.message || 'Network error. Please try again later.';
+          messageBox.style.color = '#ff647c';
+        } finally {
+          submitButton.disabled = false;
+          submitButton.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Enquiry';
+        }
+      });
+    })();
+  </script>
 </body>
-
 </html>
